@@ -34,15 +34,15 @@ class MindergasSensor(SensorEntity):
         self._attr_entity_registry_enabled_default = True
         
         # LTS Vereisten:
-        self._attr_device_class = SensorDeviceClass.GAS
         self._attr_native_unit_of_measurement = "m³"
-        
+
         # Bepaal de juiste state_class op basis van het type sensor
         if sensor_type in ["usage_contract_year", "prognosis_contract_year"]:
             # Dit zijn oplopende totalen binnen het contractjaar -> LTS TOTAL
+            self._attr_device_class = SensorDeviceClass.GAS
             self._attr_state_class = SensorStateClass.TOTAL
         else:
-            # Dit is een berekend gemiddelde/meting per graaddag -> LTS MEASUREMENT
+            # Gemiddelde per graaddag: geen meterstand, dus geen device_class gas (HA staat gas + measurement niet toe)
             self._attr_state_class = SensorStateClass.MEASUREMENT
 
     @property
