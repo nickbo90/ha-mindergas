@@ -7,6 +7,7 @@
   "documentation": "https://github.com/nickbo90/ha-mindergas",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/nickbo90/ha-mindergas/issues",
-  "requirements": ["aiohttp"],
+  "requirements": [],
+  "categories": ["energy.meters_monitoring"],
   "version": "0.1.10"
 }
