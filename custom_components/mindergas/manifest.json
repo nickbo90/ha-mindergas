@@ -1,6 +1,7 @@
 {
   "domain": "mindergas",
   "name": "Mindergas.nl",
+  "categories": ["energy.meters_monitoring"],
   "codeowners": ["@nickbo90"],
   "config_flow": true,
   "dependencies": [],
@@ -8,6 +9,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/nickbo90/ha-mindergas/issues",
   "requirements": [],
-  "categories": ["energy.meters_monitoring"],
   "version": "0.1.11"
 }
