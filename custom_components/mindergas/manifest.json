@@ -9,5 +9,5 @@
   "issue_tracker": "https://github.com/nickbo90/ha-mindergas/issues",
   "requirements": [],
   "categories": ["energy.meters_monitoring"],
-  "version": "0.1.10"
+  "version": "0.1.11"
 }
